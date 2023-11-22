@@ -25,7 +25,6 @@ h2 staat eronder omdat ik daar nog een andere code had toegevoegd
 <img width="254" alt="Scherm­afbeelding 2023-11-22 om 13 10 48" src="https://github.com/Akikosophia/look-and-feel-custom-properties/assets/144008863/915c5176-99c3-483b-a4bd-a234aeace8fe">
 
 
-Comments schrijven toevoegen ?
 
 
 
