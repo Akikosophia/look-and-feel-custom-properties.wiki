@@ -10,7 +10,7 @@ Hier heb ik in de root aangegeven wat de kleuren, font-sizes zijn die ik heb geb
 
 code en screenshots
 
-# Structuur CSS
+### Structuur CSS
 
 Ik heb de DRY (niet herhalen) toegepast bij de h1,h2,h3 en dit op één regel toegepast. 
 Omdat dit eerst onder elkaar stond en daardoor meer code moest schrijven dan nodig was WET( herhalen).
