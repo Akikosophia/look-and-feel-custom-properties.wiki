@@ -1,1 +1,13 @@
-Welcome to the look-and-feel-custom-properties wiki!
+
+# 1. Analyseren
+
+hoe het eerst was
+
+# 2. Bouwen / Ontwerpen
+
+code en screenshots
+
+# Structuur CSS
+
+
+
