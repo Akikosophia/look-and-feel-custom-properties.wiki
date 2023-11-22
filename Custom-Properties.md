@@ -10,6 +10,9 @@ Hier heb ik in de root aangegeven wat de kleuren, font-sizes zijn die ik heb geb
 
 <img width="233" alt="Scherm­afbeelding 2023-11-22 om 13 07 47" src="https://github.com/Akikosophia/look-and-feel-custom-properties/assets/144008863/3700084e-2b00-45dc-a354-ef8455cbd64c">
 
+<img width="503" alt="Scherm­afbeelding 2023-11-22 om 13 16 13" src="https://github.com/Akikosophia/look-and-feel-custom-properties/assets/144008863/ad77fe59-aa34-49fd-bd35-f66911f8d9c6">
+
+
 code en screenshots
 
 ### Structuur CSS
