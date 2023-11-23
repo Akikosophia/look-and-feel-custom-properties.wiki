@@ -8,12 +8,9 @@ Ik heb eerst naar mijn code gekeken wat ik zou kunnen veranderen qwa kleuren of 
 
 Hier heb ik in de root aangegeven wat de kleuren, font-sizes zijn die ik heb gebruikt voor de website (omdat dit voor de hele website geld heb ik dit in de root aangegeven). En hier heb ik ook de naamgeving en var toegepast.
 
-<img width="233" alt="Scherm­afbeelding 2023-11-22 om 13 07 47" src="https://github.com/Akikosophia/look-and-feel-custom-properties/assets/144008863/3700084e-2b00-45dc-a354-ef8455cbd64c">
+<img width="278" alt="Scherm­afbeelding 2023-11-23 om 14 27 18" src="https://github.com/Akikosophia/look-and-feel-custom-properties/assets/144008863/3506cb3e-d177-422a-9b21-0fe3eccf60f0">
+<img width="299" alt="Scherm­afbeelding 2023-11-23 om 14 28 37" src="https://github.com/Akikosophia/look-and-feel-custom-properties/assets/144008863/2aaf3d7e-f556-4560-a069-dd989e207b58">
 
-<img width="503" alt="Scherm­afbeelding 2023-11-22 om 13 16 13" src="https://github.com/Akikosophia/look-and-feel-custom-properties/assets/144008863/ad77fe59-aa34-49fd-bd35-f66911f8d9c6">
-
-
-code en screenshots
 
 ### Structuur CSS
 
